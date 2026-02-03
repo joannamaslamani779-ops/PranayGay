@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Gift For You, Pranay! 💙</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Landing Page -->
+    <div id="landingPage" class="page active">
+        <div class="landing-content">
+            <div class="gift-container">
+                <img src="giftbox.png" alt="Gift Box" class="gift-box-image">
+            </div>
+            <h1 class="landing-title">Pranay, I made something special for you! 💙</h1>
+            <p class="landing-subtitle">Want to see what it is?</p>
+            
+            <div class="button-group">
+                <button class="btn btn-yes" onclick="showGifts()">Yes! 🥰</button>
+                <button class="btn btn-no" onclick="showBeating()">No</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- No Response - Funny Popup -->
+    <div id="beatingModal" class="modal">
+        <div class="modal-content beating-content">
+            <div class="meme-box">
+                <img src="meme.jpeg" alt="Meme" class="meme-image">
+            </div>
+            <h2>Aukat mai reh BSDK ! </h2>
+            <p>CHUP CHAP VAPAS JA! 😤</p>
+            <button class="btn btn-modal" onclick="goBack()">Go Back</button>
+        </div>
+    </div>
+
+    <!-- Valentine No Modal -->
+    <div id="valentineNoModal" class="modal">
+        <div class="modal-content beating-content">
+            <div class="meme-box">
+                <img src="meme.jpeg" alt="Meme" class="meme-image">
+            </div>
+            <h2>Wapas kar abh starting se bc</h2>
+            <button class="btn btn-modal" onclick="goBackToStart()">Go Back</button>
+        </div>
+    </div>
+
+    <!-- Congratulations Page -->
+    <div id="congratsPage" class="page">
+        <div class="congrats-container">
+            <div class="congrats-content">
+                <h1 class="congrats-title">Good job 🥺💖</h1>
+                <p class="congrats-subtitle">You made the right choice!</p>
+                <p class="congrats-message">Since you said yes, here are your gifts 🎁✨</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Valentine Question Page -->
+    <div id="valentinePage" class="page">
+        <div class="valentine-container">
+            <div class="valentine-content">
+                <h1 class="valentine-title">Hold on, important question!</h1>
+                <p class="valentine-question">Will you be my Valentine ? 😏</p>
+                <div class="valentine-buttons">
+                    <button class="btn btn-valentine" onclick="proceedToGifts()">Yes 😌</button>
+                    <button class="btn btn-valentine-no" onclick="valentineNo()">No</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gifts Page -->
+    <div id="giftsPage" class="page">
+        <div class="gifts-container">
+            <h1 class="gifts-title">Choose Your Gift! 🎁</h1>
+            <p class="gifts-subtitle">Pick one of these special gifts...</p>
+            
+            <div class="gifts-grid">
+                <!-- Gift 1 -->
+                <div class="gift-card" onclick="openGift(1)">
+                    <div class="gift-icon">🎵</div>
+                    <h3>Since music sounds better with you, here's some songs that rem</h3>
+                    <p>Our favorite songs together</p>
+                    <div class="gift-arrow">→</div>
+                </div>
+
+                <!-- Gift 3 -->
+                <div class="gift-card" onclick="openGift(2)">
+                    <div class="gift-icon">📸</div>
+                    <h3>Memory Gallery</h3>
+                    <p>Moments we'll cherish forever</p>
+                    <div class="gift-arrow">→</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gift 1: Playlist -->
+    <div id="gift1Page" class="page">
+        <button class="back-btn" onclick="goToGifts()">← Back</button>
+        <div class="gift-content-container">
+            <div class="playlist-box">
+                <h2>🎵 Our Special Playlist</h2>
+                <p class="playlist-subtitle">Songs that remind me of you and us</p>
+                <div class="songs-list">
+                    <div class="song-item">
+                        <span class="song-number">1.</span>
+                        <div class="song-info">
+                            <div class="song-title">Tu Chahiye</div>
+                            <div class="song-artist">I need you</div>
+                        </div>
+                    </div>
+                    <div class="song-item">
+                        <span class="song-number">2.</span>
+                        <div class="song-info">
+                            <div class="song-title">Iris</div>
+                            <div class="song-artist">You're all I need</div>
+                        </div>
+                    </div>
+                    <div class="song-item">
+                        <span class="song-number">3.</span>
+                        <div class="song-info">
+                            <div class="song-title">Stand By Me</div>
+                            <div class="song-artist">I'll always be here for you</div>
+                        </div>
+                    </div>
+                    <div class="song-item">
+                        <span class="song-number">4.</span>
+                        <div class="song-info">
+                            <div class="song-title">Sweet</div>
+                            <div class="song-artist">You're so sweet</div>
+                        </div>
+                    </div>
+                    <div class="song-item">
+                        <span class="song-number">5.</span>
+                        <div class="song-info">
+                            <div class="song-title">Thinkin Of You</div>
+                            <div class="song-artist">Always on my mind</div>
+                        </div>
+                    </div>
+                    <div class="song-item">
+                        <span class="song-number">6.</span>
+                        <div class="song-info">
+                            <div class="song-title">About You</div>
+                            <div class="song-artist">Everything about you</div>
+                        </div>
+                    </div>
+                    <div class="song-item">
+                        <span class="song-number">7.</span>
+                        <div class="song-info">
+                            <div class="song-title">Perfect</div>
+                            <div class="song-artist">You're perfect for me</div>
+                        </div>
+                    </div>
+                    <div class="song-item">
+                        <span class="song-number">8.</span>
+                        <div class="song-info">
+                            <div class="song-title">Othaiyadi Pathayila</div>
+                            <div class="song-artist">A beautiful journey with you</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gift 2: Memory Gallery -->
+    <div id="gift2Page" class="page">
+        <button class="back-btn" onclick="goToGifts()">← Back</button>
+        <div class="gift-content-container">
+            <div class="gallery-box">
+                <h2>Hamare Cutu Pics</h2>
+                <p class="gallery-subtitle">Moments that made us who we are</p>
+                <div class="memories-grid">
+                    <div class="memory-item" style="animation-delay: 0.1s">
+                        <img src="memory1.jpeg" alt="Memory 1" class="memory-image">
+                        <h4>Memory 1</h4>
+                        <p>Beautiful moment ✨</p>
+                    </div>
+                    <div class="memory-item" style="animation-delay: 0.2s">
+                        <img src="memory2.jpeg" alt="Memory 2" class="memory-image">
+                        <h4>Memory 2</h4>
+                        <p>Cherished times 🌙</p>
+                    </div>
+                    <div class="memory-item" style="animation-delay: 0.3s">
+                        <img src="memory3.jpeg" alt="Memory 3" class="memory-image">
+                        <h4>Memory 3</h4>
+                        <p>Special moments 🌍</p>
+                    </div>
+                    <div class="memory-item" style="animation-delay: 0.4s">
+                        <img src="memory4.jpeg" alt="Memory 4" class="memory-image">
+                        <h4>Memory 4</h4>
+                        <p>Just us 💙</p>
+                    </div>
+                    <div class="memory-item" style="animation-delay: 0.5s">
+                        <img src="memory5.jpeg" alt="Memory 5" class="memory-image">
+                        <h4>Memory 5</h4>
+                        <p>Happy times 😄</p>
+                    </div>
+                    <div class="memory-item" style="animation-delay: 0.6s">
+                        <img src="adventure.jpeg" alt="Adventure" class="memory-image">
+                        <h4>Adventure</h4>
+                        <p>Forever & Always 💙</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
